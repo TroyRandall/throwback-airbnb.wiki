@@ -16,7 +16,7 @@
 * Users, that are logged in, and are the Owner of the review, may delete a review for a spot on that spots details page.
 * Users may only post 1 review per Spot.
 
-##SpotImages
+## SpotImages
 
 *Users, who are logged in, may upload up to 5 images when creating the spot.
 *Once the spot is created, Users will be unable to edit the imaged related to the spot.
