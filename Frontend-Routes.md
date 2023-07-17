@@ -1,20 +1,20 @@
-##Home
+## Home
 /
 
-##Login
+## Login
 /login
 
-##Sign Up
+## Sign Up
 /signup
 
-##Spot By Id
+## Spot By Id
 /spots/:id
 
-##Create Spot
+## Create Spot
 /spots/create
 
-##Update Spot
+## Update Spot
 /spots/:id/update
 
-##Current Users Spots
+## Current Users Spots
 /mycollection
