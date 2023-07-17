@@ -6,3 +6,4 @@ Welcome to the throwback-airbnb wiki!
 * [Users Stories](https://github.com/TroyRandall/throwback-airbnb/wiki/User-Stories)
 * [State Shape](https://github.com/TroyRandall/throwback-airbnb/wiki/State-Shape)
 * [MVP's](https://github.com/TroyRandall/throwback-airbnb/wiki/MVP's)
+* [Frontend Routes](https://github.com/TroyRandall/throwback-airbnb/wiki/Frontend-Routes)
